@@ -1,0 +1,30 @@
+
+ command prompt : 
+
+// create virtual environment
+    >python -m venv venv
+
+    >venv\Scripts\activate
+
+    >pip install fastapi uvicorn
+
+     >pip freeze > requirements.txt
+
+
+ git bash: 
+
+  >python -m venv venv
+
+  >source venv/Scripts/activate
+
+  >pip install fastapi uvicorn
+
+  >pip freeze > requirements.txt  (like package.json -> show all dependencies)
+
+ // notes: 
+
+pip install fastapi uvicorn
+
+uvicorn --version
+
+> server run command: uvicorn main:app --reload
